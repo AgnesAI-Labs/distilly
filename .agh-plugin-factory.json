@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "@titanwings/distilly",
+  "version": "1.0.0",
+  "canonicalId": "npm:@titanwings/distilly@1.0.0",
+  "originRepo": "titanwings/distilly",
+  "sourceDigest": "sha256:4ea7f3a5c6db2582c49a6315eb7b7a3c33f298a7fe0e60bdf485b8a93f7678d2",
+  "candidateDigest": "sha256:0d0ac19a7b6e5c8b0d132db1db31dde83ba1b6f84898a2623d565739c51ac7bb",
+  "updatedAt": "2026-12-17T13:12:40.039Z"
+}

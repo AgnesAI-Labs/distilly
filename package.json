@@ -1,0 +1,76 @@
+{
+  "name": "@titanwings/distilly",
+  "version": "1.0.0",
+  "description": "Distill source material into reusable Person Profiles for AI agents.",
+  "type": "module",
+  "license": "MIT",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "SKILL.md",
+    "prompts",
+    "tools",
+    "requirements.txt",
+    "requirements-optional.txt",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agnes-plugin",
+    "agent-skill",
+    "distillation",
+    "person-profile",
+    "persona"
+  ],
+  "author": "titanwings",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/titanwings/distilly.git"
+  },
+  "homepage": "https://github.com/titanwings/distilly#readme",
+  "bugs": {
+    "url": "https://github.com/titanwings/distilly/issues"
+  },
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0",
+    "node": ">=18"
+  },
+  "agnes": {
+    "plugins": [
+      {
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "inject": [
+          "skills"
+        ],
+        "metadata": {
+          "displayName": "Distilly",
+          "summary": "Registers the distilly skill: first-run owner profiles plus colleague, relationship and celebrity Person Profiles distilled from messages, documents, interviews and public sources.",
+          "description": "Registers the distilly skill with its bundled prompt flows and Python tooling, covering owner setup, distillation, incremental updates and generated-skill management.",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Distilly 人物画像蒸馏",
+              "summary": "注册 distilly 技能：完成首次主人画像设置，并从消息、文档、访谈与公开资料中蒸馏同事、关系与名人人物画像。",
+              "description": "注册 distilly 技能及其随包提示词流程与 Python 工具，覆盖主人画像设置、蒸馏、增量更新与生成技能管理。"
+            }
+          }
+        }
+      }
+    ],
+    "provides": [
+      "skills"
+    ],
+    "metadata": {
+      "displayName": "Distilly",
+      "summary": "Registers the distilly skill: first-run owner profiles plus colleague, relationship and celebrity Person Profiles distilled from messages, documents, interviews and public sources.",
+      "description": "Registers the distilly skill with its bundled prompt flows and Python tooling, covering owner setup, distillation, incremental updates and generated-skill management.",
+      "locales": {
+        "zh-CN": {
+          "displayName": "Distilly 人物画像蒸馏",
+          "summary": "注册 distilly 技能：完成首次主人画像设置，并从消息、文档、访谈与公开资料中蒸馏同事、关系与名人人物画像。",
+          "description": "注册 distilly 技能及其随包提示词流程与 Python 工具，覆盖主人画像设置、蒸馏、增量更新与生成技能管理。"
+        }
+      }
+    }
+  }
+}
